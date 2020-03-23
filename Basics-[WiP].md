@@ -54,3 +54,21 @@ purchase ID |
 ### How to receive the reward
 Customer should make a purchase. Prior putting the purchase into the database 
 
+
+
+## Customer
+
+Customer is a person who makes purchases (triggers adding purchases into the corresponding table)
+
+### Model description
+
+Customer db model is represented as follows
+
+customer | type | description
+------- | ------ | ------ 
+ID | int | unique **(PK)**
+first_name | varchar(100) | optional 
+last_name | varchar(100) | optional 
+nickname | varchar(100) | optional (required when customer doesn't want to specify a real name)
+birth_date | TIMESTAMP | optional 
+gender | ENUM | optional 
