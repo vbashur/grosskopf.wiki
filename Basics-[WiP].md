@@ -74,6 +74,10 @@ birth_date | Date('YYYY-MM-DD') | optional
 registered_on | Date('YYYY-MM-DD') | mandatory  
 gender | varchar(100) | optional 
 
+## Merchant
+Merchant is a business that can accept purchases, manage campaigns and handle rewards
+
+### Model description
 
 Merchant db model is represented as follows
 
