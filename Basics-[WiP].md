@@ -64,11 +64,25 @@ Customer is a person who makes purchases (triggers adding purchases into the cor
 
 Customer db model is represented as follows
 
-customer | type | description
+column | type | description
 ------- | ------ | ------ 
 ID | int | unique **(PK)**
 first_name | varchar(100) | optional 
 last_name | varchar(100) | optional 
 nickname | varchar(100) | optional (required when customer doesn't want to specify a real name)
-birth_date | TIMESTAMP | optional 
-gender | ENUM | optional 
+birth_date | Date('YYYY-MM-DD') | optional 
+registered_on | Date('YYYY-MM-DD') | mandatory  
+gender | varchar(100) | optional 
+
+
+Merchant db model is represented as follows
+
+column | type | description
+------- | ------ | ------ 
+ID | int | unique **(PK)**
+first_name_contact | varchar(100) | mandatory
+last_name_contact | varchar(100) | mandatory
+company_name | varchar(100) | optional 
+company_address | varchar(100) | optional 
+registered_on | Date('YYYY-MM-DD') | mandatory
+tax_information | varchar(100) | optional 
